@@ -327,7 +327,7 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
-      - uses: actions/download-artifact@v7
+      - uses: actions/download-artifact@v8
         with:
           path: dist
           pattern: debutkit-*  # 배포 파일만(서명 전 파일 artifact 제외)
