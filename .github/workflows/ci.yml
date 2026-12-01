@@ -33,7 +33,7 @@ jobs:
       - name: Qt libraries (Linux)
         if: runner.os == 'Linux'
         run: sudo apt-get update && sudo apt-get install -y libegl1 libxkbcommon0 libfontconfig1
-      - uses: actions/setup-node@v5
+      - uses: actions/setup-node@v7
         with:
           node-version: 24  # 커뮤니티 Worker 시험(내장 SQLite, Node 22.5 이상)
       - name: Install
